@@ -1,0 +1,42 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: azure;
+    color: blue;
+}
+h1{
+    color: blueviolet;
+}
+a{
+    color: cadetblue;
+}
+a:hover{
+    color: cornflowerblue;
+}
+ul> li{
+    font-weight: bold;
+}
+h1+p{
+    background-color: aquamarine;
+    padding: 10px;
+    border-radius: 5px;
+}
+ul li:hover{
+    color: red;
+}
+ul li:nth-child(3){
+    color: chocolate;
+}
+p:not(:first_of_type){
+    text-decoration: underline;
+}
+ul li::before{
+    content:"";
+}
+a::after{
+    font-size: 200%;
+    color: darksalmon;
+}
+p::first-letter{
+    font-size: 200%;
+    color: hotpink;
+}
